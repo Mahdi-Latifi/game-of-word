@@ -1,0 +1,146 @@
+[gd_scene load_steps=11 format=3 uid="uid://d4l5n02bg4ftw"]
+
+[ext_resource type="Script" path="res://Script/menu/test_menu.gd" id="1_21u6u"]
+[ext_resource type="Texture2D" uid="uid://ck5vwonnh1krq" path="res://GFx/level/container4.png" id="2_fq6q2"]
+[ext_resource type="Texture2D" uid="uid://be2ydkcpoq3p6" path="res://GFx/x/coin32.png" id="2_glwh6"]
+[ext_resource type="Texture2D" uid="uid://csews753y3gla" path="res://GFx/res/key.png" id="4_qn4r7"]
+[ext_resource type="Texture2D" uid="uid://beaqdldjbswnw" path="res://GFx/res/energy.png" id="6_nivtp"]
+[ext_resource type="Texture2D" uid="uid://os4xouywffq8" path="res://GFx/res/WHEAL.png" id="8_7eh74"]
+[ext_resource type="Texture2D" uid="uid://dg0v1kmndd4fu" path="res://GFx/res/WHEAL_pressed.png" id="9_tpg8q"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_iqgmd"]
+font_size = 20
+
+[sub_resource type="LabelSettings" id="LabelSettings_ryg8b"]
+font_size = 20
+
+[sub_resource type="LabelSettings" id="LabelSettings_hln3l"]
+font_size = 20
+
+[node name="Node2D" type="CanvasLayer"]
+script = ExtResource("1_21u6u")
+
+[node name="HBoxContainer" type="HBoxContainer" parent="."]
+layout_direction = 2
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -330.5
+offset_right = 330.5
+offset_bottom = 64.0
+grow_horizontal = 2
+theme_override_constants/separation = 135
+
+[node name="wheal_chance" type="TextureButton" parent="HBoxContainer"]
+layout_mode = 2
+texture_normal = ExtResource("8_7eh74")
+texture_pressed = ExtResource("9_tpg8q")
+stretch_mode = 0
+
+[node name="Key" type="TextureRect" parent="HBoxContainer"]
+layout_mode = 2
+texture = ExtResource("4_qn4r7")
+expand_mode = 2
+
+[node name="Label" type="Label" parent="HBoxContainer/Key"]
+layout_direction = 3
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.977
+anchor_top = 0.43
+anchor_right = 0.977
+anchor_bottom = 0.43
+offset_right = 40.0
+offset_bottom = 23.0
+grow_horizontal = 2
+grow_vertical = 2
+label_settings = SubResource("LabelSettings_iqgmd")
+metadata/_edit_use_anchors_ = true
+
+[node name="Energy" type="TextureRect" parent="HBoxContainer"]
+layout_mode = 2
+texture = ExtResource("6_nivtp")
+expand_mode = 2
+
+[node name="energy number" type="Label" parent="HBoxContainer/Energy"]
+layout_direction = 3
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 1.93
+anchor_top = 0.52
+anchor_right = 1.93
+anchor_bottom = 0.52
+offset_left = -57.0
+offset_top = -8.0
+offset_right = -17.0
+offset_bottom = 15.0
+grow_horizontal = 2
+grow_vertical = 2
+label_settings = SubResource("LabelSettings_ryg8b")
+metadata/_edit_use_anchors_ = true
+
+[node name="Coin" type="TextureRect" parent="HBoxContainer"]
+layout_mode = 2
+texture = ExtResource("2_glwh6")
+expand_mode = 3
+
+[node name="coin_number" type="Label" parent="HBoxContainer/Coin"]
+layout_direction = 3
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.946
+anchor_top = 0.507
+anchor_right = 0.946
+anchor_bottom = 0.507
+offset_top = -11.5
+offset_right = 40.0
+offset_bottom = 11.5
+grow_horizontal = 2
+grow_vertical = 2
+label_settings = SubResource("LabelSettings_hln3l")
+horizontal_alignment = 2
+metadata/_edit_use_anchors_ = true
+
+[node name="CenterContainer" type="CenterContainer" parent="."]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -32.0
+offset_top = -32.0
+offset_right = 32.0
+offset_bottom = 32.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBoxContainer" type="FlowContainer" parent="CenterContainer"]
+layout_mode = 2
+theme_override_constants/v_separation = 210
+alignment = 1
+
+[node name="Menu" type="TextureButton" parent="CenterContainer/VBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture_normal = ExtResource("2_fq6q2")
+stretch_mode = 0
+
+[node name="Label" type="Label" parent="CenterContainer/VBoxContainer/Menu"]
+layout_direction = 3
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -33.0
+offset_top = -16.0
+offset_right = 33.0
+offset_bottom = 7.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "شروع بازی"
+
+[connection signal="pressed" from="HBoxContainer/wheal_chance" to="." method="_on_wheal_chance_pressed"]
+[connection signal="pressed" from="CenterContainer/VBoxContainer/Menu" to="." method="_on_texture_button_pressed"]

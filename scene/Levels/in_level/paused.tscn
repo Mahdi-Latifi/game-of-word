@@ -1,0 +1,122 @@
+[gd_scene load_steps=3 format=3 uid="uid://bq0hk1hpnpyh7"]
+
+[ext_resource type="Script" path="res://Script/level/paused.gd" id="1_o343h"]
+[ext_resource type="Texture2D" uid="uid://c4wk34fuoep7" path="res://GFx/level/container64.png" id="2_1i745"]
+
+[node name="paused" type="CanvasLayer"]
+process_mode = 3
+script = ExtResource("1_o343h")
+
+[node name="Panel" type="Panel" parent="."]
+custom_minimum_size = Vector2(200, 500)
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -20.0
+offset_right = 20.0
+offset_bottom = 20.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Label" type="Label" parent="Panel"]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.5
+anchor_top = 0.165
+anchor_right = 0.5
+anchor_bottom = 0.165
+grow_horizontal = 2
+grow_vertical = 2
+text = "fffff"
+horizontal_alignment = 1
+
+[node name="resume" type="TextureButton" parent="Panel"]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.5
+anchor_top = 0.357
+anchor_right = 0.5
+anchor_bottom = 0.357
+grow_horizontal = 2
+grow_vertical = 2
+texture_normal = ExtResource("2_1i745")
+
+[node name="Label2" type="Label" parent="Panel/resume"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -11.5
+offset_right = 20.0
+offset_bottom = 11.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+text = "ادامه"
+horizontal_alignment = 1
+
+[node name="settings" type="TextureButton" parent="Panel"]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.5
+anchor_top = 0.473
+anchor_right = 0.5
+anchor_bottom = 0.473
+grow_horizontal = 2
+grow_vertical = 2
+texture_normal = ExtResource("2_1i745")
+
+[node name="Label" type="Label" parent="Panel/settings"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -29.0
+offset_top = -11.5
+offset_right = 29.0
+offset_bottom = 11.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+text = "تنظیمات"
+horizontal_alignment = 1
+
+[node name="menu" type="TextureButton" parent="Panel"]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.5
+anchor_top = 0.581
+anchor_right = 0.5
+anchor_bottom = 0.581
+grow_horizontal = 2
+grow_vertical = 2
+texture_normal = ExtResource("2_1i745")
+
+[node name="Label" type="Label" parent="Panel/menu"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -11.5
+offset_right = 20.0
+offset_bottom = 11.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+text = "منو"
+horizontal_alignment = 1
+
+[connection signal="pressed" from="Panel/resume" to="." method="_on_resume_pressed"]
+[connection signal="pressed" from="Panel/settings" to="." method="_on_settings_pressed"]
+[connection signal="pressed" from="Panel/menu" to="." method="_on_menu_pressed"]

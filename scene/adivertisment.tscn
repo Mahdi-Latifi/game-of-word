@@ -1,0 +1,18 @@
+[gd_scene load_steps=4 format=3 uid="uid://crf4w5ps8yobh"]
+
+[ext_resource type="Script" path="res://Script/res/Adivery_managment.gd" id="1_nsyla"]
+[ext_resource type="Script" path="res://addons/adivery/advertisement.gd" id="2_guyb6"]
+
+[sub_resource type="Resource" id="Resource_pbcph"]
+script = ExtResource("2_guyb6")
+prepare = true
+type = 2
+name = "rewarded"
+placement_id = "16414bae-368e-4904-b259-c5b89362206dce6b2a8"
+
+[node name="Adivery" type="Node"]
+process_mode = 3
+script = ExtResource("1_nsyla")
+advertisements = Array[ExtResource("2_guyb6")]([SubResource("Resource_pbcph")])
+
+[connection signal="on_rewarded_ad_loaded" from="." to="." method="_on_on_rewarded_ad_loaded"]

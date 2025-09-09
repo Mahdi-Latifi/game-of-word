@@ -1,0 +1,7 @@
+[gd_scene load_steps=2 format=3 uid="uid://bvc4egvm4vw8"]
+
+[ext_resource type="Texture2D" uid="uid://y0y13jukacia" path="res://GFx/third/آ.png" id="1_plbat"]
+
+[node name="آ" type="Sprite2D"]
+position = Vector2(302, 823)
+texture = ExtResource("1_plbat")

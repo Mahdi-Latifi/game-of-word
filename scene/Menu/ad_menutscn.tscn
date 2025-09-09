@@ -1,0 +1,145 @@
+[gd_scene load_steps=9 format=3 uid="uid://cq45kuertlk6k"]
+
+[ext_resource type="Script" path="res://Script/ad_menutscn.gd" id="1_7ya3w"]
+[ext_resource type="Texture2D" uid="uid://c4wk34fuoep7" path="res://GFx/level/container64.png" id="1_pmf4r"]
+[ext_resource type="PackedScene" uid="uid://ntdwj311q6e" path="res://scene/Menu/wheal_chance.tscn" id="1_ypcu8"]
+[ext_resource type="Texture2D" uid="uid://bvnpb25rdm2y6" path="res://GFx/level/containeyellowpress.png" id="2_3kc4a"]
+[ext_resource type="Script" path="res://Script/res/ad.gd" id="3_c7f7v"]
+[ext_resource type="Texture2D" uid="uid://cga0qjs1jyvyj" path="res://GFx/level/answer.png" id="3_wldio"]
+[ext_resource type="PackedScene" uid="uid://dtbj53efx3t03" path="res://scene/countdowntscn.tscn" id="7_hx4xk"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_m61e5"]
+texture = ExtResource("2_3kc4a")
+
+[node name="ad_menu" type="CanvasLayer"]
+process_mode = 3
+script = ExtResource("1_7ya3w")
+
+[node name="MarginContainer" type="MarginContainer" parent="."]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -280.0
+offset_top = -280.0
+offset_right = 280.0
+offset_bottom = 280.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 30
+theme_override_constants/margin_top = 30
+theme_override_constants/margin_right = 30
+theme_override_constants/margin_bottom = 30
+
+[node name="Panel" type="Panel" parent="MarginContainer"]
+custom_minimum_size = Vector2(500, 500)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxTexture_m61e5")
+
+[node name="back" type="TextureButton" parent="MarginContainer/Panel"]
+layout_mode = 1
+offset_right = 32.0
+offset_bottom = 32.0
+texture_normal = ExtResource("3_wldio")
+
+[node name="Label" type="Label" parent="MarginContainer/Panel/back"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -0.5
+offset_top = -11.5
+offset_right = 0.5
+offset_bottom = 11.5
+grow_horizontal = 2
+grow_vertical = 2
+text = "برگشت"
+horizontal_alignment = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer/Panel"]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.472
+anchor_top = 0.285
+anchor_right = 0.472
+anchor_bottom = 0.285
+offset_top = 20.5
+offset_bottom = 20.5
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Sprite2D" parent="MarginContainer/Panel/VBoxContainer" node_paths=PackedStringArray("parent") instance=ExtResource("1_ypcu8")]
+position = Vector2(11, 32.5)
+parent = NodePath("../../../..")
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer/Panel"]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.469
+anchor_top = 0.817
+anchor_right = 0.469
+anchor_bottom = 0.817
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_constants/separation = 85
+
+[node name="ad" type="TextureButton" parent="MarginContainer/Panel/HBoxContainer"]
+layout_mode = 2
+disabled = true
+texture_normal = ExtResource("1_pmf4r")
+texture_disabled = ExtResource("2_3kc4a")
+stretch_mode = 3
+script = ExtResource("3_c7f7v")
+
+[node name="Label_menu" type="Label" parent="MarginContainer/Panel/HBoxContainer/ad"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -15.5
+offset_top = -11.5
+offset_right = 15.5
+offset_bottom = 11.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+text = "تبلیغ"
+
+[node name="daily" type="TextureButton" parent="MarginContainer/Panel/HBoxContainer"]
+layout_mode = 2
+texture_normal = ExtResource("1_pmf4r")
+texture_disabled = ExtResource("2_3kc4a")
+
+[node name="Label_menu" type="Label" parent="MarginContainer/Panel/HBoxContainer/daily"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -11.5
+offset_top = -11.5
+offset_right = 11.5
+offset_bottom = 11.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+text = "روزانه
+
+"
+
+[node name="background" parent="MarginContainer/Panel/HBoxContainer/daily" instance=ExtResource("7_hx4xk")]
+layout_mode = 0
+offset_left = -23.0
+offset_top = 45.5
+offset_right = -22.0
+offset_bottom = 68.5
+
+[connection signal="pressed" from="MarginContainer/Panel/back" to="." method="_on_back_button_pressed"]
+[connection signal="pressed" from="MarginContainer/Panel/HBoxContainer/ad" to="MarginContainer/Panel/HBoxContainer/ad" method="_on_pressed"]
+[connection signal="pressed" from="MarginContainer/Panel/HBoxContainer/daily" to="." method="_on_daily_pressed"]

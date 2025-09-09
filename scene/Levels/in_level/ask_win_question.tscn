@@ -1,0 +1,119 @@
+[gd_scene load_steps=4 format=3 uid="uid://cpa5rfxbw4n1b"]
+
+[ext_resource type="Script" path="res://Script/ask_win_question.gd" id="1_4hxtc"]
+[ext_resource type="Texture2D" uid="uid://c4wk34fuoep7" path="res://GFx/level/container64.png" id="2_y104s"]
+[ext_resource type="Texture2D" uid="uid://bvnpb25rdm2y6" path="res://GFx/level/containeyellowpress.png" id="3_ay3ya"]
+
+[node name="ask_win_question" type="CanvasLayer"]
+process_mode = 3
+script = ExtResource("1_4hxtc")
+
+[node name="MarginContainer" type="MarginContainer" parent="."]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 150
+theme_override_constants/margin_top = 400
+theme_override_constants/margin_right = 150
+theme_override_constants/margin_bottom = 400
+
+[node name="Panel" type="Panel" parent="MarginContainer"]
+layout_mode = 2
+
+[node name="CenterContainer" type="CenterContainer" parent="MarginContainer/Panel"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -52.0
+offset_top = -62.5
+offset_right = 52.0
+offset_bottom = 62.5
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer/Panel/CenterContainer"]
+layout_mode = 2
+theme_override_constants/separation = 60
+
+[node name="CenterContainer" type="CenterContainer" parent="MarginContainer/Panel/CenterContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="question" type="Label" parent="MarginContainer/Panel/CenterContainer/VBoxContainer/CenterContainer"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 20
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer/Panel/CenterContainer/VBoxContainer"]
+layout_mode = 2
+theme_override_constants/separation = 100
+
+[node name="first_answer" type="TextureButton" parent="MarginContainer/Panel/CenterContainer/VBoxContainer/HBoxContainer"]
+layout_mode = 2
+texture_normal = ExtResource("2_y104s")
+texture_disabled = ExtResource("3_ay3ya")
+
+[node name="Lable_1" type="Label" parent="MarginContainer/Panel/CenterContainer/VBoxContainer/HBoxContainer/first_answer"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -11.5
+offset_top = -11.5
+offset_right = 11.5
+offset_bottom = 11.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+text = "منو"
+
+[node name="second_answer" type="TextureButton" parent="MarginContainer/Panel/CenterContainer/VBoxContainer/HBoxContainer"]
+layout_mode = 2
+texture_normal = ExtResource("2_y104s")
+texture_disabled = ExtResource("3_ay3ya")
+
+[node name="Label_2" type="Label" parent="MarginContainer/Panel/CenterContainer/VBoxContainer/HBoxContainer/second_answer"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -11.5
+offset_top = -11.5
+offset_right = 11.5
+offset_bottom = 11.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+text = "انرژی"
+
+[node name="third_answer" type="TextureButton" parent="MarginContainer/Panel/CenterContainer/VBoxContainer/HBoxContainer"]
+layout_mode = 2
+texture_normal = ExtResource("2_y104s")
+texture_disabled = ExtResource("3_ay3ya")
+
+[node name="Label_3" type="Label" parent="MarginContainer/Panel/CenterContainer/VBoxContainer/HBoxContainer/third_answer"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -11.5
+offset_top = -11.5
+offset_right = 11.5
+offset_bottom = 11.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+text = "تبلیغ"
+
+[connection signal="pressed" from="MarginContainer/Panel/CenterContainer/VBoxContainer/HBoxContainer/first_answer" to="." method="_on_first_answer_pressed"]
+[connection signal="pressed" from="MarginContainer/Panel/CenterContainer/VBoxContainer/HBoxContainer/second_answer" to="." method="_on_second_answer_pressed"]
+[connection signal="pressed" from="MarginContainer/Panel/CenterContainer/VBoxContainer/HBoxContainer/third_answer" to="." method="_on_third_answer_pressed"]

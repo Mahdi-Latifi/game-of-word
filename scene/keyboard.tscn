@@ -1,0 +1,293 @@
+[gd_scene load_steps=65 format=3 uid="uid://b78yqypdl6eih"]
+
+[ext_resource type="Texture2D" uid="uid://cjods72cm8d3b" path="res://GFx/third/آnotpress.png" id="1_3fd7t"]
+[ext_resource type="Texture2D" uid="uid://y0y13jukacia" path="res://GFx/third/آ.png" id="2_s3bp2"]
+[ext_resource type="Texture2D" uid="uid://bfxijttbcj5lo" path="res://GFx/third/بpressnot.png" id="3_dvgah"]
+[ext_resource type="Texture2D" uid="uid://bkheivy0hk2t4" path="res://GFx/third/بpress.png" id="4_n0210"]
+[ext_resource type="Texture2D" uid="uid://dtors4chb5rlb" path="res://GFx/third/تnotpress.png" id="4_pffma"]
+[ext_resource type="Texture2D" uid="uid://cl5c6s3438h7i" path="res://GFx/third/تpress.png" id="5_pmbmf"]
+[ext_resource type="Texture2D" uid="uid://b47oiqj5x8fuu" path="res://GFx/third/پnotpress.png" id="5_tefmg"]
+[ext_resource type="Texture2D" uid="uid://cq6sykndoav8k" path="res://GFx/third/پpress.png" id="6_xemo7"]
+[ext_resource type="Texture2D" uid="uid://bmlts1jls4f4f" path="res://GFx/third/سnotpress.png" id="7_lsdyw"]
+[ext_resource type="Texture2D" uid="uid://bqffe4yosv5p7" path="res://GFx/third/سpress.png" id="8_gbjgt"]
+[ext_resource type="Texture2D" uid="uid://d1xcvtmejpyh7" path="res://GFx/third/ثnotpress.png" id="9_a2yeg"]
+[ext_resource type="Texture2D" uid="uid://cd0imcv5nk7ue" path="res://GFx/third/شnotpress.png" id="9_l2h0h"]
+[ext_resource type="Texture2D" uid="uid://cg57q6wnqp1s0" path="res://GFx/third/شpress.png" id="10_ab8ay"]
+[ext_resource type="Texture2D" uid="uid://b1wu2a87ac8m3" path="res://GFx/third/ثpress.png" id="10_qondt"]
+[ext_resource type="Texture2D" uid="uid://d4dmhgmoekcao" path="res://GFx/third/چnotpress.png" id="11_4pm08"]
+[ext_resource type="Texture2D" uid="uid://b6n8oecgqm541" path="res://GFx/third/لnotpress.png" id="11_bdwoh"]
+[ext_resource type="Texture2D" uid="uid://cbglljjls5skl" path="res://GFx/third/لpress.png" id="12_55tl5"]
+[ext_resource type="Texture2D" uid="uid://bae2eyia7dt16" path="res://GFx/third/چpress.png" id="12_l6lhy"]
+[ext_resource type="Texture2D" uid="uid://dbgd5qunuijt3" path="res://GFx/third/جnotpress.png" id="13_j3ehr"]
+[ext_resource type="Texture2D" uid="uid://b3ys36vcgvbuu" path="res://GFx/third/مnotpress.png" id="13_s27gr"]
+[ext_resource type="Texture2D" uid="uid://kd4r82xpfml0" path="res://GFx/third/جpress.png" id="14_hky8f"]
+[ext_resource type="Texture2D" uid="uid://dgsia3cwdi7jt" path="res://GFx/third/مpress.png" id="14_pwixl"]
+[ext_resource type="Texture2D" uid="uid://ds71u1pxl1pmy" path="res://GFx/third/حnotpress.png" id="15_ekkww"]
+[ext_resource type="Texture2D" uid="uid://j4wq8muu5eyj" path="res://GFx/third/نnotpress.png" id="15_pf0bk"]
+[ext_resource type="Texture2D" uid="uid://btjy3cuq52vak" path="res://GFx/third/نpress.png" id="16_cmefb"]
+[ext_resource type="Texture2D" uid="uid://b8yjamspkbb0c" path="res://GFx/third/حpress.png" id="16_rcae0"]
+[ext_resource type="Texture2D" uid="uid://bkc4vlq3xo48p" path="res://GFx/third/یnotpress.png" id="17_jgcwt"]
+[ext_resource type="Texture2D" uid="uid://cxgy8tqewr1im" path="res://GFx/third/خnotpress.png" id="17_pgwyo"]
+[ext_resource type="Texture2D" uid="uid://cj4uglm446xg6" path="res://GFx/third/یpress.png" id="18_cele3"]
+[ext_resource type="Texture2D" uid="uid://ckhj4s4wt1523" path="res://GFx/third/خpress.png" id="18_cn3dw"]
+[ext_resource type="Texture2D" uid="uid://bv1f0uc3epxc5" path="res://GFx/third/دnotpress.png" id="19_m27pf"]
+[ext_resource type="Texture2D" uid="uid://cvb0skjmtmlux" path="res://GFx/third/دpress.png" id="20_o5ikb"]
+[ext_resource type="Texture2D" uid="uid://d4lba5pl466ys" path="res://GFx/third/ذnotpress.png" id="21_xdhuv"]
+[ext_resource type="Texture2D" uid="uid://b0geb2xctnipk" path="res://GFx/third/ذpress.png" id="22_tvlya"]
+[ext_resource type="Texture2D" uid="uid://bwgt0pwms22h" path="res://GFx/third/رnotpress.png" id="23_33d2f"]
+[ext_resource type="Texture2D" uid="uid://ctwws5ogh6" path="res://GFx/third/رpress.png" id="24_nbwaf"]
+[ext_resource type="Texture2D" uid="uid://dsnx3mrogsaox" path="res://GFx/third/زnotpress.png" id="25_ratfc"]
+[ext_resource type="Texture2D" uid="uid://c1628un6d6xf7" path="res://GFx/third/زpress.png" id="26_frdx5"]
+[ext_resource type="Texture2D" uid="uid://y7xp60w7gjue" path="res://GFx/third/ژnotpress.png" id="27_l3wrh"]
+[ext_resource type="Texture2D" uid="uid://cm1eufpaq2vwd" path="res://GFx/third/ژpress.png" id="28_4mshg"]
+[ext_resource type="Texture2D" uid="uid://ddakrmpnfyfg7" path="res://GFx/third/طnotpress.png" id="29_u6v8c"]
+[ext_resource type="Texture2D" uid="uid://dga7kkwt3horu" path="res://GFx/third/طpress.png" id="30_26qxc"]
+[ext_resource type="Texture2D" uid="uid://cnb5cg0y7p0e2" path="res://GFx/third/ظnotpress.png" id="31_5tomw"]
+[ext_resource type="Texture2D" uid="uid://4o07hjujkfrk" path="res://GFx/third/ظpress.png" id="32_q1266"]
+[ext_resource type="Texture2D" uid="uid://cir0hve6mfpkr" path="res://GFx/third/صnotpress.png" id="37_xheyp"]
+[ext_resource type="Texture2D" uid="uid://b6wnsfob7kj0w" path="res://GFx/third/صpress.png" id="38_6x1hw"]
+[ext_resource type="Texture2D" uid="uid://d2hw7acvd2wx7" path="res://GFx/third/ضnotpress.png" id="39_5e8xi"]
+[ext_resource type="Texture2D" uid="uid://cwgqh7llf4vql" path="res://GFx/third/ضpress.png" id="40_yqfk4"]
+[ext_resource type="Texture2D" uid="uid://cug1tdhe6j6sa" path="res://GFx/third/عnotpress.png" id="41_c45s8"]
+[ext_resource type="Texture2D" uid="uid://g3k0f7v5d2ul" path="res://GFx/third/عpress.png" id="42_rau6x"]
+[ext_resource type="Texture2D" uid="uid://ky02ldvvwmdf" path="res://GFx/third/غnotpress.png" id="43_lgd4f"]
+[ext_resource type="Texture2D" uid="uid://cxdbb1g6eakhn" path="res://GFx/third/غpress.png" id="44_vgybg"]
+[ext_resource type="Texture2D" uid="uid://dhs3glcb3c1yu" path="res://GFx/third/فnotpress.png" id="45_jrerl"]
+[ext_resource type="Texture2D" uid="uid://cm4ouy8o222df" path="res://GFx/third/فpress.png" id="46_5hdoj"]
+[ext_resource type="Texture2D" uid="uid://boyqdf6w07m8f" path="res://GFx/third/قnotpress.png" id="47_qdlm2"]
+[ext_resource type="Texture2D" uid="uid://b7hegpgykxh85" path="res://GFx/third/قpress.png" id="48_tv2rk"]
+[ext_resource type="Texture2D" uid="uid://ltltgxja5npb" path="res://GFx/third/کnotpress.png" id="49_4kdso"]
+[ext_resource type="Texture2D" uid="uid://x1ph0amtnwhi" path="res://GFx/third/کpress.png" id="50_h3gea"]
+[ext_resource type="Texture2D" uid="uid://3ep0uq4q14rn" path="res://GFx/third/گnotpress.png" id="51_vf1a2"]
+[ext_resource type="Texture2D" uid="uid://d0fhvw8ouea7m" path="res://GFx/third/گpress.png" id="52_hwnh0"]
+[ext_resource type="Texture2D" uid="uid://coe7w57byg6q3" path="res://GFx/third/وnotpress.png" id="59_m5cn1"]
+[ext_resource type="Texture2D" uid="uid://caewedxskko7u" path="res://GFx/third/وpress.png" id="60_fsts7"]
+[ext_resource type="Texture2D" uid="uid://bmoh5cngpgjk1" path="res://GFx/third/هnotpress.png" id="61_sy7a7"]
+[ext_resource type="Texture2D" uid="uid://dkvqfonlnmuhg" path="res://GFx/third/هpress.png" id="62_okrtr"]
+
+[node name="Keyboard" type="Sprite2D"]
+position = Vector2(358, 938)
+
+[node name="ا" type="TouchScreenButton" parent="."]
+position = Vector2(-24, -24)
+texture_normal = ExtResource("1_3fd7t")
+texture_pressed = ExtResource("2_s3bp2")
+shape_visible = false
+action = "ا"
+
+[node name="ب" type="TouchScreenButton" parent="."]
+position = Vector2(-130, -24)
+texture_normal = ExtResource("3_dvgah")
+texture_pressed = ExtResource("4_n0210")
+shape_visible = false
+action = "ب"
+
+[node name="پ" type="TouchScreenButton" parent="."]
+position = Vector2(135, 29)
+texture_normal = ExtResource("5_tefmg")
+texture_pressed = ExtResource("6_xemo7")
+shape_visible = false
+action = "پ"
+
+[node name="ت" type="TouchScreenButton" parent="."]
+position = Vector2(29, -24)
+texture_normal = ExtResource("4_pffma")
+texture_pressed = ExtResource("5_pmbmf")
+shape_visible = false
+action = "ت"
+
+[node name="ث" type="TouchScreenButton" parent="."]
+position = Vector2(188, 29)
+texture_normal = ExtResource("9_a2yeg")
+texture_pressed = ExtResource("10_qondt")
+shape_visible = false
+action = "ث"
+
+[node name="ج" type="TouchScreenButton" parent="."]
+position = Vector2(188, -77)
+texture_normal = ExtResource("13_j3ehr")
+texture_pressed = ExtResource("14_hky8f")
+shape_visible = false
+action = "ج"
+
+[node name="چ" type="TouchScreenButton" parent="."]
+position = Vector2(241, -77)
+texture_normal = ExtResource("11_4pm08")
+texture_pressed = ExtResource("12_l6lhy")
+shape_visible = false
+action = "چ"
+
+[node name="ح" type="TouchScreenButton" parent="."]
+position = Vector2(135, -77)
+texture_normal = ExtResource("15_ekkww")
+texture_pressed = ExtResource("16_rcae0")
+shape_visible = false
+action = "ح"
+
+[node name="خ" type="TouchScreenButton" parent="."]
+position = Vector2(82, -77)
+texture_normal = ExtResource("17_pgwyo")
+texture_pressed = ExtResource("18_cn3dw")
+shape_visible = false
+action = "خ"
+
+[node name="د" type="TouchScreenButton" parent="."]
+position = Vector2(29, 29)
+texture_normal = ExtResource("19_m27pf")
+texture_pressed = ExtResource("20_o5ikb")
+shape_visible = false
+action = "د"
+
+[node name="ذ" type="TouchScreenButton" parent="."]
+position = Vector2(-24, 29)
+texture_normal = ExtResource("21_xdhuv")
+texture_pressed = ExtResource("22_tvlya")
+shape_visible = false
+action = "ذ"
+
+[node name="ر" type="TouchScreenButton" parent="."]
+position = Vector2(-77, 29)
+texture_normal = ExtResource("23_33d2f")
+texture_pressed = ExtResource("24_nbwaf")
+shape_visible = false
+action = "ر"
+
+[node name="ز" type="TouchScreenButton" parent="."]
+position = Vector2(-130, 29)
+texture_normal = ExtResource("25_ratfc")
+texture_pressed = ExtResource("26_frdx5")
+shape_visible = false
+action = "ز"
+
+[node name="ژ" type="TouchScreenButton" parent="."]
+position = Vector2(-183, 29)
+texture_normal = ExtResource("27_l3wrh")
+texture_pressed = ExtResource("28_4mshg")
+shape_visible = false
+action = "ژ"
+
+[node name="ط" type="TouchScreenButton" parent="."]
+position = Vector2(-236, 29)
+texture_normal = ExtResource("29_u6v8c")
+texture_pressed = ExtResource("30_26qxc")
+shape_visible = false
+action = "ط"
+
+[node name="ظ" type="TouchScreenButton" parent="."]
+position = Vector2(-289, 29)
+texture_normal = ExtResource("31_5tomw")
+texture_pressed = ExtResource("32_q1266")
+shape_visible = false
+action = "ظ"
+
+[node name="س" type="TouchScreenButton" parent="."]
+position = Vector2(-236, -24)
+texture_normal = ExtResource("7_lsdyw")
+texture_pressed = ExtResource("8_gbjgt")
+shape_visible = false
+action = "س"
+
+[node name="ش" type="TouchScreenButton" parent="."]
+position = Vector2(-289, -24)
+texture_normal = ExtResource("9_l2h0h")
+texture_pressed = ExtResource("10_ab8ay")
+shape_visible = false
+action = "ش"
+
+[node name="ص" type="TouchScreenButton" parent="."]
+position = Vector2(-236, -77)
+texture_normal = ExtResource("37_xheyp")
+texture_pressed = ExtResource("38_6x1hw")
+shape_visible = false
+action = "ص"
+
+[node name="ض" type="TouchScreenButton" parent="."]
+position = Vector2(-289, -77)
+texture_normal = ExtResource("39_5e8xi")
+texture_pressed = ExtResource("40_yqfk4")
+shape_visible = false
+action = "ض"
+
+[node name="ع" type="TouchScreenButton" parent="."]
+position = Vector2(-24, -77)
+texture_normal = ExtResource("41_c45s8")
+texture_pressed = ExtResource("42_rau6x")
+shape_visible = false
+action = "ع"
+
+[node name="غ" type="TouchScreenButton" parent="."]
+position = Vector2(-77, -77)
+texture_normal = ExtResource("43_lgd4f")
+texture_pressed = ExtResource("44_vgybg")
+shape_visible = false
+action = "غ"
+
+[node name="ف" type="TouchScreenButton" parent="."]
+position = Vector2(-130, -77)
+texture_normal = ExtResource("45_jrerl")
+texture_pressed = ExtResource("46_5hdoj")
+shape_visible = false
+action = "ف"
+
+[node name="ق" type="TouchScreenButton" parent="."]
+position = Vector2(-183, -77)
+texture_normal = ExtResource("47_qdlm2")
+texture_pressed = ExtResource("48_tv2rk")
+shape_visible = false
+action = "ق"
+
+[node name="ک" type="TouchScreenButton" parent="."]
+position = Vector2(188, -24)
+texture_normal = ExtResource("49_4kdso")
+texture_pressed = ExtResource("50_h3gea")
+shape_visible = false
+action = "ک"
+
+[node name="گ" type="TouchScreenButton" parent="."]
+position = Vector2(241, -24)
+texture_normal = ExtResource("51_vf1a2")
+texture_pressed = ExtResource("52_hwnh0")
+shape_visible = false
+action = "گ"
+
+[node name="ل" type="TouchScreenButton" parent="."]
+position = Vector2(-77, -24)
+texture_normal = ExtResource("11_bdwoh")
+texture_pressed = ExtResource("12_55tl5")
+shape_visible = false
+action = "ل"
+
+[node name="م" type="TouchScreenButton" parent="."]
+position = Vector2(135, -24)
+texture_normal = ExtResource("13_s27gr")
+texture_pressed = ExtResource("14_pwixl")
+shape_visible = false
+action = "م"
+
+[node name="ن" type="TouchScreenButton" parent="."]
+position = Vector2(82, -24)
+texture_normal = ExtResource("15_pf0bk")
+texture_pressed = ExtResource("16_cmefb")
+shape_visible = false
+action = "ن"
+
+[node name="و" type="TouchScreenButton" parent="."]
+position = Vector2(82, 29)
+texture_normal = ExtResource("59_m5cn1")
+texture_pressed = ExtResource("60_fsts7")
+shape_visible = false
+action = "و"
+
+[node name="ه" type="TouchScreenButton" parent="."]
+position = Vector2(29, -77)
+texture_normal = ExtResource("61_sy7a7")
+texture_pressed = ExtResource("62_okrtr")
+shape_visible = false
+action = "ه"
+
+[node name="ی" type="TouchScreenButton" parent="."]
+position = Vector2(-183, -25)
+texture_normal = ExtResource("17_jgcwt")
+texture_pressed = ExtResource("18_cele3")
+shape_visible = false
+action = "ی"

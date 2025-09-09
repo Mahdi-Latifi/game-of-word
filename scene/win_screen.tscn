@@ -1,0 +1,144 @@
+[gd_scene load_steps=3 format=3 uid="uid://diq0f05klifaa"]
+
+[ext_resource type="Script" path="res://Script/level/win_screen.gd" id="1_8nmsq"]
+[ext_resource type="Texture2D" uid="uid://c4wk34fuoep7" path="res://GFx/level/container64.png" id="1_r14wi"]
+
+[node name="win_screen" type="CanvasLayer"]
+process_mode = 3
+script = ExtResource("1_8nmsq")
+
+[node name="MarginContainer" type="MarginContainer" parent="."]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -225.0
+offset_top = -150.0
+offset_right = 225.0
+offset_bottom = 150.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+
+[node name="Panel" type="Panel" parent="MarginContainer"]
+custom_minimum_size = Vector2(450, 300)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+
+[node name="next_level" type="TouchScreenButton" parent="MarginContainer/Panel"]
+position = Vector2(340, 207)
+texture_normal = ExtResource("1_r14wi")
+
+[node name="Label_menu" type="Label" parent="MarginContainer/Panel/next_level"]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -11.5
+offset_top = -11.5
+offset_right = 11.5
+offset_bottom = 11.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+text = "بعدی"
+
+[node name="level_menu" type="TouchScreenButton" parent="MarginContainer/Panel"]
+position = Vector2(207, 208)
+texture_normal = ExtResource("1_r14wi")
+
+[node name="Label_menu" type="Label" parent="MarginContainer/Panel/level_menu"]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -11.5
+offset_top = -11.5
+offset_right = 11.5
+offset_bottom = 11.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+text = "منو مراحل"
+
+[node name="Menu" type="TouchScreenButton" parent="MarginContainer/Panel"]
+position = Vector2(70, 207)
+texture_normal = ExtResource("1_r14wi")
+
+[node name="Label_menu" type="Label" parent="MarginContainer/Panel/Menu"]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -11.5
+offset_top = -11.5
+offset_right = 11.5
+offset_bottom = 11.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+text = "منو
+"
+
+[node name="Label" type="Label" parent="MarginContainer/Panel"]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -43.0
+offset_right = 43.0
+offset_bottom = 28.0
+grow_horizontal = 2
+theme_override_font_sizes/font_size = 20
+text = "شما بردید"
+
+[node name="get_coin" type="Label" parent="MarginContainer/Panel"]
+layout_mode = 0
+offset_left = 323.0
+offset_top = 84.0
+offset_right = 409.0
+offset_bottom = 112.0
+theme_override_font_sizes/font_size = 20
+text = "سکه گرفته"
+
+[node name="Timer1" type="Timer" parent="MarginContainer/Panel/get_coin"]
+
+[node name="coin" type="Label" parent="MarginContainer/Panel/get_coin"]
+layout_mode = 0
+offset_left = -105.0
+offset_top = 1.0
+offset_right = -19.0
+offset_bottom = 29.0
+theme_override_font_sizes/font_size = 20
+
+[node name="all_coin" type="Label" parent="MarginContainer/Panel"]
+layout_mode = 0
+offset_left = 310.0
+offset_top = 129.0
+offset_right = 411.0
+offset_bottom = 157.0
+theme_override_font_sizes/font_size = 20
+text = "همه سکه ها"
+
+[node name="Timer2" type="Timer" parent="MarginContainer/Panel/all_coin"]
+wait_time = 0.5
+
+[node name="coin" type="Label" parent="MarginContainer/Panel/all_coin"]
+layout_mode = 0
+offset_left = -105.0
+offset_top = 1.0
+offset_right = -19.0
+offset_bottom = 29.0
+theme_override_font_sizes/font_size = 20
+
+[connection signal="pressed" from="MarginContainer/Panel/next_level" to="." method="_on_next_level_pressed"]
+[connection signal="pressed" from="MarginContainer/Panel/level_menu" to="." method="_on_level_menu_pressed"]
+[connection signal="pressed" from="MarginContainer/Panel/Menu" to="." method="_on_menu_pressed"]
+[connection signal="timeout" from="MarginContainer/Panel/get_coin/Timer1" to="." method="_on_timer_1_timeout"]
+[connection signal="timeout" from="MarginContainer/Panel/all_coin/Timer2" to="." method="_on_timer_2_timeout"]

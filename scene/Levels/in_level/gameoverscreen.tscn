@@ -1,0 +1,132 @@
+[gd_scene load_steps=6 format=3 uid="uid://c6puo6t8hebih"]
+
+[ext_resource type="Texture2D" uid="uid://c4wk34fuoep7" path="res://GFx/level/container64.png" id="1_i2hhv"]
+[ext_resource type="Script" path="res://Script/menu_button.gd" id="2_ogdxk"]
+[ext_resource type="Script" path="res://Script/energy.gd" id="3_4rewc"]
+[ext_resource type="Script" path="res://Script/res/ad.gd" id="3_wsywp"]
+[ext_resource type="Texture2D" uid="uid://bvnpb25rdm2y6" path="res://GFx/level/containeyellowpress.png" id="4_d56ks"]
+
+[node name="Gameoverscreen" type="CanvasLayer"]
+process_mode = 3
+
+[node name="MarginContainer" type="MarginContainer" parent="."]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -150.0
+offset_top = -400.0
+offset_right = 150.0
+offset_bottom = 400.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 150
+theme_override_constants/margin_top = 400
+theme_override_constants/margin_right = 150
+theme_override_constants/margin_bottom = 400
+
+[node name="Panel" type="Panel" parent="MarginContainer"]
+custom_minimum_size = Vector2(300, 200)
+layout_mode = 2
+
+[node name="CenterContainer" type="CenterContainer" parent="MarginContainer/Panel"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -58.0
+offset_top = -47.5
+offset_right = 58.0
+offset_bottom = 47.5
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer/Panel/CenterContainer"]
+layout_mode = 2
+theme_override_constants/separation = 80
+alignment = 1
+
+[node name="CenterContainer" type="CenterContainer" parent="MarginContainer/Panel/CenterContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="MarginContainer/Panel/CenterContainer/VBoxContainer/CenterContainer"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 20
+text = "شما باختید"
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer/Panel/CenterContainer/VBoxContainer"]
+layout_mode = 2
+theme_override_constants/separation = 80
+
+[node name="ad" type="TextureButton" parent="MarginContainer/Panel/CenterContainer/VBoxContainer/HBoxContainer"]
+layout_mode = 2
+disabled = true
+texture_normal = ExtResource("1_i2hhv")
+texture_disabled = ExtResource("4_d56ks")
+stretch_mode = 3
+script = ExtResource("3_wsywp")
+
+[node name="Label_menu" type="Label" parent="MarginContainer/Panel/CenterContainer/VBoxContainer/HBoxContainer/ad"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -15.5
+offset_top = -11.5
+offset_right = 15.5
+offset_bottom = 11.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+text = "تبلیغ"
+
+[node name="energy" type="TextureButton" parent="MarginContainer/Panel/CenterContainer/VBoxContainer/HBoxContainer"]
+layout_mode = 2
+texture_normal = ExtResource("1_i2hhv")
+script = ExtResource("3_4rewc")
+
+[node name="Label_menu" type="Label" parent="MarginContainer/Panel/CenterContainer/VBoxContainer/HBoxContainer/energy"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -11.5
+offset_top = -11.5
+offset_right = 11.5
+offset_bottom = 11.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+text = "انرژی"
+
+[node name="menu" type="TextureButton" parent="MarginContainer/Panel/CenterContainer/VBoxContainer/HBoxContainer"]
+layout_mode = 2
+texture_normal = ExtResource("1_i2hhv")
+script = ExtResource("2_ogdxk")
+
+[node name="Label_menu" type="Label" parent="MarginContainer/Panel/CenterContainer/VBoxContainer/HBoxContainer/menu"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -11.5
+offset_top = -11.5
+offset_right = 11.5
+offset_bottom = 11.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+text = "منو"
+
+[connection signal="pressed" from="MarginContainer/Panel/CenterContainer/VBoxContainer/HBoxContainer/ad" to="MarginContainer/Panel/CenterContainer/VBoxContainer/HBoxContainer/ad" method="_on_pressed"]
+[connection signal="pressed" from="MarginContainer/Panel/CenterContainer/VBoxContainer/HBoxContainer/energy" to="MarginContainer/Panel/CenterContainer/VBoxContainer/HBoxContainer/energy" method="_on_pressed"]
+[connection signal="pressed" from="MarginContainer/Panel/CenterContainer/VBoxContainer/HBoxContainer/menu" to="MarginContainer/Panel/CenterContainer/VBoxContainer/HBoxContainer/menu" method="_on_menu_pressed"]

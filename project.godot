@@ -1,0 +1,180 @@
+; Engine configuration file.
+; It's best edited using the editor UI and not directly,
+; since the parameters that go here are not all obvious.
+;
+; Format:
+;   [section] ; section goes between []
+;   param=value ; assign values to parameters
+
+config_version=5
+
+[application]
+
+config/name="hrof"
+run/main_scene="res://scene/load_scene.tscn"
+config/quit_on_go_back=false
+config/features=PackedStringArray("4.2", "Mobile")
+config/icon="res://icon.svg"
+
+[autoload]
+
+Global="*res://scene/global.tscn"
+
+[display]
+
+window/size/viewport_width=720
+window/size/viewport_height=1080
+window/size/initial_position_type=0
+window/size/window_width_override=640
+window/size/window_height_override=360
+window/stretch/mode="canvas_items"
+window/stretch/aspect="expand"
+window/handheld/orientation=1
+
+[editor_plugins]
+
+enabled=PackedStringArray("res://addons/adivery/plugin.cfg")
+
+[input]
+
+"ا"={
+"deadzone": 0.5,
+"events": []
+}
+"ب"={
+"deadzone": 0.5,
+"events": []
+}
+"پ"={
+"deadzone": 0.5,
+"events": []
+}
+"ت"={
+"deadzone": 0.5,
+"events": []
+}
+"ث"={
+"deadzone": 0.5,
+"events": []
+}
+"ج"={
+"deadzone": 0.5,
+"events": []
+}
+"چ"={
+"deadzone": 0.5,
+"events": []
+}
+"ح"={
+"deadzone": 0.5,
+"events": []
+}
+"خ"={
+"deadzone": 0.5,
+"events": []
+}
+"د"={
+"deadzone": 0.5,
+"events": []
+}
+"ذ"={
+"deadzone": 0.5,
+"events": []
+}
+"ر"={
+"deadzone": 0.5,
+"events": []
+}
+"ز"={
+"deadzone": 0.5,
+"events": []
+}
+"ژ"={
+"deadzone": 0.5,
+"events": []
+}
+"ط"={
+"deadzone": 0.5,
+"events": []
+}
+"ظ"={
+"deadzone": 0.5,
+"events": []
+}
+"س"={
+"deadzone": 0.5,
+"events": []
+}
+"ش"={
+"deadzone": 0.5,
+"events": []
+}
+"ص"={
+"deadzone": 0.5,
+"events": []
+}
+"ض"={
+"deadzone": 0.5,
+"events": []
+}
+"ع"={
+"deadzone": 0.5,
+"events": []
+}
+"غ"={
+"deadzone": 0.5,
+"events": []
+}
+"ف"={
+"deadzone": 0.5,
+"events": []
+}
+"ق"={
+"deadzone": 0.5,
+"events": []
+}
+"ک"={
+"deadzone": 0.5,
+"events": []
+}
+"گ"={
+"deadzone": 0.5,
+"events": []
+}
+"ل"={
+"deadzone": 0.5,
+"events": []
+}
+"م"={
+"deadzone": 0.5,
+"events": []
+}
+"ن"={
+"deadzone": 0.5,
+"events": []
+}
+"و"={
+"deadzone": 0.5,
+"events": []
+}
+"ه"={
+"deadzone": 0.5,
+"events": []
+}
+"ی"={
+"deadzone": 0.5,
+"events": []
+}
+container={
+"deadzone": 0.5,
+"events": []
+}
+
+[input_devices]
+
+pointing/emulate_touch_from_mouse=true
+
+[rendering]
+
+renderer/rendering_method="mobile"
+textures/vram_compression/import_etc2_astc=true

@@ -1,0 +1,83 @@
+[gd_scene load_steps=5 format=3 uid="uid://ntdwj311q6e"]
+
+[ext_resource type="Script" path="res://Script/wheal_chance_parent_node.gd" id="1_mo8bc"]
+[ext_resource type="Texture2D" uid="uid://oxwvg07q1n6" path="res://GFx/res/big_wheal_wheal.png" id="1_q7o0i"]
+[ext_resource type="Script" path="res://Script/wheal_chance_spin.gd" id="2_ffrs1"]
+[ext_resource type="Texture2D" uid="uid://dvbgtya7m4mvq" path="res://GFx/res/pointer.png" id="2_ki4sj"]
+
+[node name="Sprite2D" type="Node2D" node_paths=PackedStringArray("child")]
+script = ExtResource("1_mo8bc")
+child = NodePath("wheal")
+
+[node name="wheal" type="Sprite2D" parent="."]
+position = Vector2(-0.0125084, -0.0897398)
+texture = ExtResource("1_q7o0i")
+offset = Vector2(0.457958, -2.58296)
+script = ExtResource("2_ffrs1")
+
+[node name="shape_in_random_wheal" type="Area2D" parent="."]
+position = Vector2(16.5526, -25.8484)
+scale = Vector2(0.447368, 0.434426)
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="shape_in_random_wheal"]
+polygon = PackedVector2Array(-6.99988, -13.4998, 2.00014, -33.4998, 16.0002, -26.4998, 32.0002, -12.4998, 46.0003, 4.50017, 54.0003, 20.5002, -20.9999, 52.5001, -22.9999, 47.5001, -28.9999, 41.5001, -10.9999, -4.49982)
+
+[node name="Label" type="Label" parent="shape_in_random_wheal"]
+offset_left = -12.3471
+offset_top = 15.7145
+offset_right = 27.6529
+offset_bottom = 38.7145
+rotation = -0.785397
+
+[node name="shape_in_random_wheal2" type="Area2D" parent="."]
+position = Vector2(32.2106, 9.53674e-07)
+scale = Vector2(0.447368, 0.434426)
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="shape_in_random_wheal2"]
+position = Vector2(-5.67607, -14.9259)
+rotation = 0.785398
+polygon = PackedVector2Array(-6.99988, -13.4998, 2.00014, -33.4998, 16.0002, -26.4998, 32.0002, -12.4998, 46.0003, 4.50017, 54.0003, 20.5002, -20.9999, 52.5001, -22.9999, 47.5001, -28.9999, 41.5001, -10.9999, -4.49982)
+
+[node name="shape_in_random_wheal3" type="Area2D" parent="."]
+position = Vector2(-6.95934, -29.3188)
+rotation = -0.785398
+scale = Vector2(0.447368, 0.434426)
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="shape_in_random_wheal3"]
+polygon = PackedVector2Array(-6.99988, -13.4998, 2.00014, -33.4998, 16.0002, -26.4998, 32.0002, -12.4998, 46.0003, 4.50017, 54.0003, 20.5002, -20.9999, 52.5001, -22.9999, 47.5001, -28.9999, 41.5001, -10.9999, -4.49982)
+
+[node name="shape_in_random_wheal4" type="Area2D" parent="."]
+position = Vector2(-26.7094, -15.8025)
+rotation = -1.5708
+scale = Vector2(0.447368, 0.434426)
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="shape_in_random_wheal4"]
+polygon = PackedVector2Array(-6.99988, -13.4998, 2.00014, -33.4998, 16.0002, -26.4998, 32.0002, -12.4998, 46.0003, 4.50017, 54.0003, 20.5002, -20.9999, 52.5001, -22.9999, 47.5001, -28.9999, 41.5001, -10.9999, -4.49982)
+
+[node name="shape_in_random_wheal5" type="Area2D" parent="."]
+position = Vector2(-30.6594, 7.57719)
+rotation = -2.35619
+scale = Vector2(0.447368, 0.434426)
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="shape_in_random_wheal5"]
+polygon = PackedVector2Array(-6.99988, -13.4998, 2.00014, -33.4998, 16.0002, -26.4998, 32.0002, -12.4998, 46.0003, 4.50017, 54.0003, 20.5002, -20.9999, 52.5001, -22.9999, 47.5001, -28.9999, 41.5001, -10.9999, -4.49982)
+
+[node name="shape_in_random_wheal6" type="Area2D" parent="."]
+position = Vector2(-15.9879, 26.2078)
+rotation = -3.14159
+scale = Vector2(0.447368, 0.434426)
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="shape_in_random_wheal6"]
+polygon = PackedVector2Array(-6.99988, -13.4998, 2.00014, -33.4998, 16.0002, -26.4998, 32.0002, -12.4998, 46.0003, 4.50017, 54.0003, 20.5002, -20.9999, 52.5001, -22.9999, 47.5001, -28.9999, 41.5001, -10.9999, -4.49982)
+
+[node name="point" type="Sprite2D" parent="."]
+position = Vector2(0, -46.052)
+texture = ExtResource("2_ki4sj")
+
+[node name="point" type="Area2D" parent="point"]
+position = Vector2(0.667419, 49.3891)
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="point/point"]
+position = Vector2(0, -50.4125)
+build_mode = 1
+polygon = PackedVector2Array(-0.145081, 10.1891, 8.55421, -3.903, -8.2117, -3.55742)

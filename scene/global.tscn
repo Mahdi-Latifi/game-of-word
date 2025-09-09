@@ -1,0 +1,31 @@
+[gd_scene load_steps=6 format=3 uid="uid://cs0m0e1bv6ago"]
+
+[ext_resource type="Script" path="res://Script/global.gd" id="1_k48dw"]
+[ext_resource type="Script" path="res://addons/adivery/adivery_node.gd" id="2_acb7w"]
+[ext_resource type="Script" path="res://addons/adivery/advertisement.gd" id="3_rpuba"]
+[ext_resource type="AudioStream" uid="uid://cog7sdaxcih16" path="res://sfx/upahang_-_تکنوازی_سه_تار_استاد_احمد_عبادی_-_آواز_ابوعطا.mp3" id="4_vbnwd"]
+
+[sub_resource type="Resource" id="Resource_icnrg"]
+script = ExtResource("3_rpuba")
+prepare = true
+type = 2
+name = "rewarded"
+placement_id = "16414bae-368e-4904-b259-c5b89362206d"
+
+[node name="Global" type="Node"]
+process_mode = 3
+script = ExtResource("1_k48dw")
+
+[node name="Adivery" type="Node" parent="."]
+process_mode = 3
+script = ExtResource("2_acb7w")
+advertisements = Array[ExtResource("3_rpuba")]([SubResource("Resource_icnrg")])
+
+[node name="background_audio" type="AudioStreamPlayer2D" parent="."]
+stream = ExtResource("4_vbnwd")
+autoplay = true
+max_distance = 100000.0
+
+[connection signal="on_rewarded_ad_closed" from="Adivery" to="." method="_on_adivery_on_rewarded_ad_closed"]
+[connection signal="on_rewarded_ad_loaded" from="Adivery" to="." method="_on_adivery_on_rewarded_ad_loaded"]
+[connection signal="on_rewarded_ad_shown" from="Adivery" to="." method="_on_adivery_on_rewarded_ad_shown"]

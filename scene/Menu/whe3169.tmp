@@ -1,0 +1,268 @@
+[gd_scene load_steps=6 format=3 uid="uid://ntdwj311q6e"]
+
+[ext_resource type="Script" path="res://Script/menu/wheal_chance_parent_node.gd" id="1_mo8bc"]
+[ext_resource type="Texture2D" uid="uid://cr0fctd8dib31" path="res://GFx/res/my_wheal_chance_128.png" id="2_84uro"]
+[ext_resource type="Script" path="res://Script/menu/wheal_chance_spin.gd" id="2_ffrs1"]
+[ext_resource type="Texture2D" uid="uid://dvbgtya7m4mvq" path="res://GFx/res/pointer.png" id="2_ki4sj"]
+[ext_resource type="Script" path="res://Script/menu/shape_in_random_wheal.gd" id="2_kx01y"]
+
+[node name="Sprite2D" type="Node2D" node_paths=PackedStringArray("child")]
+scale = Vector2(2, 2)
+script = ExtResource("1_mo8bc")
+child = NodePath("wheal")
+
+[node name="wheal" type="Sprite2D" parent="."]
+position = Vector2(1.03377, -2.08111)
+texture = ExtResource("2_84uro")
+offset = Vector2(-0.588322, -0.59159)
+script = ExtResource("2_ffrs1")
+
+[node name="shape_random_2d_item" type="Area2D" parent="wheal"]
+process_mode = 3
+position = Vector2(-0.20788, 0.19336)
+collision_layer = 3
+collision_mask = 3
+script = ExtResource("2_kx01y")
+number = 100
+type = 1
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="wheal/shape_random_2d_item"]
+polygon = PackedVector2Array(0, 0, 45.8494, -41.1321, 26.1027, -57.771, 0.297974, -62.8232)
+
+[node name="Label" type="Label" parent="wheal/shape_random_2d_item"]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -1.8098
+offset_top = -26.0443
+offset_right = 45.1902
+offset_bottom = 1.95572
+grow_horizontal = 2
+grow_vertical = 2
+rotation = -1.0472
+theme_override_font_sizes/font_size = 10
+text = "10 کلید"
+
+[node name="shape_random_2d_item2" type="Area2D" parent="wheal"]
+process_mode = 3
+position = Vector2(-0.213256, 0.190981)
+rotation = 1.10305
+collision_layer = 3
+collision_mask = 3
+script = ExtResource("2_kx01y")
+number = 50
+type = 1
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="wheal/shape_random_2d_item2"]
+polygon = PackedVector2Array(0, 0, 47.3279, -38.7707, 19.8017, -59.5888, -15.2023, -59.8028)
+
+[node name="Label" type="Label" parent="wheal/shape_random_2d_item2"]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -4.25706
+offset_top = -21.4187
+offset_right = 28.7429
+offset_bottom = 1.58128
+grow_horizontal = 2
+grow_vertical = 2
+rotation = -1.309
+theme_override_font_sizes/font_size = 10
+text = "50 سکه"
+
+[node name="shape_random_2d_item3" type="Area2D" parent="wheal"]
+process_mode = 3
+position = Vector2(-0.213256, 0.190981)
+rotation = 2.2986
+collision_layer = 3
+collision_mask = 3
+script = ExtResource("2_kx01y")
+number = 20
+type = 1
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="wheal/shape_random_2d_item3"]
+polygon = PackedVector2Array(0, 0, 44.3016, -40.8663, 19.8017, -59.5888, -16.9376, -58.9335)
+
+[node name="Label" type="Label" parent="wheal/shape_random_2d_item3"]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -4.41517
+offset_top = -19.7685
+offset_right = 47.5848
+offset_bottom = 3.23154
+grow_horizontal = 2
+grow_vertical = 2
+rotation = -1.309
+theme_override_font_sizes/font_size = 10
+text = "20 سکه"
+
+[node name="shape_random_2d_item4" type="Area2D" parent="wheal"]
+process_mode = 3
+position = Vector2(-0.213256, 0.190981)
+rotation = 3.43306
+collision_layer = 3
+collision_mask = 3
+script = ExtResource("2_kx01y")
+number = 2
+type = 2
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="wheal/shape_random_2d_item4"]
+polygon = PackedVector2Array(0, 0, 41.0267, -44.1095, 10.6305, -60.4761, -16.9376, -58.9335)
+
+[node name="Label" type="Label" parent="wheal/shape_random_2d_item4"]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -7.7624
+offset_top = -15.3874
+offset_right = 39.2376
+offset_bottom = 7.61256
+grow_horizontal = 2
+grow_vertical = 2
+rotation = -1.309
+theme_override_font_sizes/font_size = 10
+text = "2 انرژی"
+
+[node name="shape_random_2d_item5" type="Area2D" parent="wheal"]
+process_mode = 3
+position = Vector2(-0.213256, 0.190981)
+rotation = 4.48899
+collision_layer = 3
+collision_mask = 3
+script = ExtResource("2_kx01y")
+number = 2
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="wheal/shape_random_2d_item5"]
+polygon = PackedVector2Array(0, 0, -9.01627, -61.2875, -13.3829, -60.7067, -17.8592, -58.578)
+
+[node name="Label" type="Label" parent="wheal/shape_random_2d_item5"]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -14.0037
+offset_top = -26.8898
+offset_right = 21.9963
+offset_bottom = -3.88981
+grow_horizontal = 2
+grow_vertical = 2
+rotation = -1.83259
+theme_override_font_sizes/font_size = 10
+text = "2کلید"
+
+[node name="shape_random_2d_item6" type="Area2D" parent="wheal"]
+process_mode = 3
+position = Vector2(-0.213256, 0.190981)
+rotation = 4.65479
+collision_layer = 3
+collision_mask = 3
+script = ExtResource("2_kx01y")
+number = 5
+type = 2
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="wheal/shape_random_2d_item6"]
+polygon = PackedVector2Array(0, 0, 22.8791, -58.05, 3.30938, -63.3523, -17.8592, -58.578)
+
+[node name="Label" type="Label" parent="wheal/shape_random_2d_item6"]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -8.20753
+offset_top = -21.7122
+offset_right = 38.7925
+offset_bottom = 1.28776
+grow_horizontal = 2
+grow_vertical = 2
+rotation = -1.57079
+theme_override_font_sizes/font_size = 10
+text = "5 انرژی"
+
+[node name="shape_random_2d_item7" type="Area2D" parent="wheal"]
+process_mode = 3
+position = Vector2(-0.213256, 0.190981)
+rotation = -0.938987
+collision_layer = 3
+collision_mask = 3
+script = ExtResource("2_kx01y")
+number = 10
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="wheal/shape_random_2d_item7"]
+polygon = PackedVector2Array(0, 0, -2.78817, -60.3437, -10.17, -60.3506, -18.3954, -59.4943)
+
+[node name="Label" type="Label" parent="wheal/shape_random_2d_item7"]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -11.2926
+offset_top = -26.488
+offset_right = 38.7074
+offset_bottom = -3.488
+grow_horizontal = 2
+grow_vertical = 2
+rotation = -1.83259
+theme_override_font_sizes/font_size = 10
+text = "10 کلید"
+
+[node name="shape_random_2d_item8" type="Area2D" parent="wheal"]
+process_mode = 3
+position = Vector2(-0.213256, 0.190981)
+rotation = -0.642281
+collision_layer = 3
+collision_mask = 3
+script = ExtResource("2_kx01y")
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="wheal/shape_random_2d_item8"]
+polygon = PackedVector2Array(0, 0, 37.0425, -51.4058, 6.43096, -63.1549, -18.8027, -58.2429)
+
+[node name="Label" type="Label" parent="wheal/shape_random_2d_item8"]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -10.8931
+offset_top = -30.312
+offset_right = 14.1069
+offset_bottom = -7.31203
+grow_horizontal = 2
+grow_vertical = 2
+rotation = -1.309
+text = "پوچ"
+
+[node name="point2" type="Area2D" parent="."]
+process_mode = 3
+position = Vector2(0, -90)
+rotation = 3.14159
+scale = Vector2(0.368, -2)
+collision_layer = 3
+collision_mask = 3
+priority = 1
+
+[node name="point" type="Sprite2D" parent="point2"]
+position = Vector2(-1.32136e-06, 2.78109)
+texture = ExtResource("2_ki4sj")
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="point2"]
+polygon = PackedVector2Array(-0.145081, 10.1891, 8.09884, -3.57991, -8.2117, -3.55742)
+
+[node name="Timer" type="Timer" parent="."]
+wait_time = 0.223
+one_shot = true
+
+[connection signal="area_entered" from="point2" to="." method="_on_point_2_area_entered"]
+[connection signal="area_entered" from="point2" to="wheal" method="_on_point_2_area_entered"]
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]

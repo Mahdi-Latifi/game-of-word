@@ -1,0 +1,19 @@
+[gd_scene load_steps=2 format=3 uid="uid://b2ihk5lcy0rv6"]
+
+[ext_resource type="Script" path="res://Script/menu/shape_in_random_wheal.gd" id="1_g2c85"]
+
+[node name="shape_in_random_wheal" type="Area2D"]
+scale = Vector2(0.447368, 0.434426)
+script = ExtResource("1_g2c85")
+number = 1
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="."]
+top_level = true
+polygon = PackedVector2Array(0, 0, 1.3, -130, 94, -88)
+
+[node name="Label" type="Label" parent="."]
+offset_left = -12.3471
+offset_top = 15.7145
+offset_right = 27.6529
+offset_bottom = 38.7145
+rotation = -0.785397

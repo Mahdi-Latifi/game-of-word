@@ -1,0 +1,104 @@
+[gd_scene load_steps=8 format=3 uid="uid://jpc6yrw6x8k8"]
+
+[ext_resource type="Script" path="res://Script/level/Level_main.gd" id="1_g2v40"]
+[ext_resource type="PackedScene" uid="uid://b78yqypdl6eih" path="res://scene/keyboard.tscn" id="2_f5nd8"]
+[ext_resource type="Texture2D" uid="uid://b3v7te2q2858l" path="res://GFx/res/COIN.png" id="2_j6qcg"]
+[ext_resource type="PackedScene" uid="uid://os5tubvvkkg2" path="res://scene/wrong.tscn" id="4_ym0ea"]
+[ext_resource type="Texture2D" uid="uid://h06yhh5pukuw" path="res://GFx/res/key_last_resulat.png" id="5_lai6n"]
+[ext_resource type="Texture2D" uid="uid://ccs1f116kc2mn" path="res://GFx/level/SEttings.png" id="7_2p58v"]
+[ext_resource type="PackedScene" uid="uid://bbftal1le758c" path="res://scene/container.tscn" id="8_sg107"]
+
+[node name="Level_main" type="CanvasLayer"]
+script = ExtResource("1_g2v40")
+
+[node name="Level_name" type="Label" parent="."]
+anchors_preset = -1
+anchor_left = 0.258
+anchor_top = 0.021
+anchor_right = 0.258
+anchor_bottom = 0.021
+
+[node name="HBoxcontainer" type="HBoxContainer" parent="."]
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -69.0
+offset_bottom = 64.0
+grow_horizontal = 0
+
+[node name="CenterContainer" type="CenterContainer" parent="HBoxcontainer"]
+layout_direction = 2
+layout_mode = 2
+
+[node name="coin_number" type="Label" parent="HBoxcontainer/CenterContainer"]
+layout_direction = 3
+layout_mode = 2
+horizontal_alignment = 1
+vertical_alignment = 1
+metadata/_edit_use_anchors_ = true
+
+[node name="Coin" type="TextureRect" parent="HBoxcontainer"]
+layout_mode = 2
+texture = ExtResource("2_j6qcg")
+
+[node name="HBoxContainer" type="HBoxContainer" parent="."]
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -20.0
+offset_right = 20.0
+offset_bottom = 40.0
+grow_horizontal = 2
+
+[node name="wrong1" parent="HBoxContainer" instance=ExtResource("4_ym0ea")]
+position = Vector2(64, 18)
+
+[node name="wrong2" parent="HBoxContainer" instance=ExtResource("4_ym0ea")]
+position = Vector2(32, 18)
+
+[node name="wrong3" parent="HBoxContainer" instance=ExtResource("4_ym0ea")]
+position = Vector2(0, 18)
+
+[node name="Control" type="FlowContainer" parent="."]
+anchors_preset = 13
+anchor_left = 0.5
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -0.5
+offset_right = 0.5
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Keyboard" parent="Control" instance=ExtResource("2_f5nd8")]
+position = Vector2(-1.5, 999)
+
+[node name="Key" type="TouchScreenButton" parent="Control"]
+position = Vector2(291.5, 801)
+texture_normal = ExtResource("5_lai6n")
+
+[node name="Key_numbe" type="Label" parent="Control/Key"]
+layout_direction = 3
+anchors_preset = -1
+anchor_left = 1.066
+anchor_top = 0.858
+anchor_right = 1.066
+anchor_bottom = 0.858
+offset_left = -0.508003
+offset_top = -11.516
+offset_right = 0.491997
+offset_bottom = 11.484
+metadata/_edit_use_anchors_ = true
+
+[node name="0" parent="Control" instance=ExtResource("8_sg107")]
+position = Vector2(314.5, 327)
+
+[node name="1" parent="Control" instance=ExtResource("8_sg107")]
+position = Vector2(261.5, 327)
+
+[node name="setting" type="TextureButton" parent="."]
+offset_right = 40.0
+offset_bottom = 40.0
+texture_normal = ExtResource("7_2p58v")
+
+[connection signal="pressed" from="Control/Key" to="." method="_on_key_pressed"]
+[connection signal="pressed" from="setting" to="." method="_on_setting_pressed"]

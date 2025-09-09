@@ -1,0 +1,37 @@
+[gd_scene load_steps=2 format=3 uid="uid://dtbj53efx3t03"]
+
+[ext_resource type="Script" path="res://Script/countdowntscn.gd" id="1_46752"]
+
+[node name="background" type="TextureRect"]
+offset_right = 1.0
+offset_bottom = 23.0
+script = ExtResource("1_46752")
+
+[node name="HBoxContainer" type="HBoxContainer" parent="."]
+layout_mode = 1
+offset_right = 28.0
+offset_bottom = 23.0
+
+[node name="hour" type="Label" parent="HBoxContainer"]
+layout_mode = 2
+text = "00"
+
+[node name="twodot" type="Label" parent="HBoxContainer"]
+layout_mode = 2
+text = ":"
+
+[node name="minute" type="Label" parent="HBoxContainer"]
+layout_mode = 2
+text = "00"
+
+[node name="twodot2" type="Label" parent="HBoxContainer"]
+layout_mode = 2
+text = ":"
+
+[node name="sec" type="Label" parent="HBoxContainer"]
+layout_mode = 2
+text = "00"
+
+[node name="Timer" type="Timer" parent="."]
+
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]

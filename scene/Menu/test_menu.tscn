@@ -1,0 +1,261 @@
+[gd_scene load_steps=14 format=3 uid="uid://d4l5n02bg4ftw"]
+
+[ext_resource type="Script" path="res://Script/menu/test_menu.gd" id="1_21u6u"]
+[ext_resource type="Texture2D" uid="uid://cp2lkk6jje6e0" path="res://GFx/res/background/table_stecht.png" id="2_64tm2"]
+[ext_resource type="Texture2D" uid="uid://h06yhh5pukuw" path="res://GFx/res/key_last_resulat.png" id="4_lop5c"]
+[ext_resource type="Texture2D" uid="uid://c5h6h1o47cgeb" path="res://GFx/res/ENERGY3.png" id="5_joq6c"]
+[ext_resource type="Texture2D" uid="uid://b3v7te2q2858l" path="res://GFx/res/COIN.png" id="6_1cv1u"]
+[ext_resource type="Texture2D" uid="uid://cggy55t5xxpp0" path="res://GFx/res/WHEAL.png" id="8_7eh74"]
+[ext_resource type="Texture2D" uid="uid://b6v6bt8r6lh22" path="res://GFx/res/button_hover.png" id="8_83k7r"]
+[ext_resource type="FontFile" uid="uid://pxod7kun1bw1" path="res://GFx/fonts/IranNastaliq.ttf" id="8_mne0k"]
+[ext_resource type="Texture2D" uid="uid://tnj0tm4m1w1y" path="res://GFx/res/books/purple_book.png" id="8_rhlev"]
+[ext_resource type="Texture2D" uid="uid://dg0v1kmndd4fu" path="res://GFx/res/WHEAL_pressed.png" id="9_tpg8q"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_iqgmd"]
+font_size = 20
+
+[sub_resource type="LabelSettings" id="LabelSettings_ryg8b"]
+font_size = 20
+
+[sub_resource type="LabelSettings" id="LabelSettings_hln3l"]
+font_size = 20
+
+[node name="Node2D" type="CanvasLayer"]
+script = ExtResource("1_21u6u")
+
+[node name="background" type="TextureRect" parent="."]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_64tm2")
+
+[node name="TextureRect" type="TextureRect" parent="."]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -260.0
+offset_top = -247.0
+offset_right = 260.0
+offset_bottom = 247.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="."]
+layout_direction = 2
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -327.0
+offset_top = 1.0
+offset_right = 334.0
+offset_bottom = 65.0
+grow_horizontal = 2
+theme_override_constants/separation = 135
+
+[node name="wheal_chance" type="TextureButton" parent="HBoxContainer"]
+layout_mode = 2
+texture_normal = ExtResource("8_7eh74")
+texture_pressed = ExtResource("9_tpg8q")
+stretch_mode = 0
+
+[node name="Key" type="TextureRect" parent="HBoxContainer"]
+layout_mode = 2
+texture = ExtResource("4_lop5c")
+expand_mode = 3
+
+[node name="Label" type="Label" parent="HBoxContainer/Key"]
+layout_direction = 3
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 1.10485
+anchor_top = 0.296875
+anchor_right = 1.10485
+anchor_bottom = 0.375
+offset_right = 40.0
+offset_bottom = 23.0
+grow_horizontal = 2
+grow_vertical = 2
+label_settings = SubResource("LabelSettings_iqgmd")
+metadata/_edit_use_anchors_ = true
+
+[node name="Energy" type="TextureRect" parent="HBoxContainer"]
+layout_mode = 2
+texture = ExtResource("5_joq6c")
+expand_mode = 2
+
+[node name="energy number" type="Label" parent="HBoxContainer/Energy"]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = -0.570313
+anchor_top = 0.34375
+anchor_right = 0.132813
+anchor_bottom = 0.78125
+grow_horizontal = 2
+grow_vertical = 2
+label_settings = SubResource("LabelSettings_ryg8b")
+metadata/_edit_use_anchors_ = true
+
+[node name="Coin" type="TextureRect" parent="HBoxContainer"]
+layout_mode = 2
+texture = ExtResource("6_1cv1u")
+expand_mode = 3
+flip_h = true
+
+[node name="coin_number" type="Label" parent="HBoxContainer/Coin"]
+layout_direction = 3
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.946
+anchor_top = 0.507
+anchor_right = 0.946
+anchor_bottom = 0.507
+offset_top = -11.5
+offset_right = 40.0
+offset_bottom = 11.5
+grow_horizontal = 2
+grow_vertical = 2
+label_settings = SubResource("LabelSettings_hln3l")
+horizontal_alignment = 2
+metadata/_edit_use_anchors_ = true
+
+[node name="CenterContainer" type="CenterContainer" parent="."]
+anchors_preset = -1
+anchor_left = 0.5
+anchor_top = 0.237
+anchor_right = 0.5
+anchor_bottom = 0.237
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+
+[node name="VBoxContainer" type="FlowContainer" parent="CenterContainer"]
+layout_mode = 2
+theme_override_constants/v_separation = 210
+alignment = 1
+
+[node name="Menu" type="TextureButton" parent="CenterContainer/VBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture_normal = ExtResource("8_rhlev")
+texture_pressed = ExtResource("8_83k7r")
+texture_hover = ExtResource("8_83k7r")
+stretch_mode = 0
+
+[node name="Label" type="Label" parent="CenterContainer/VBoxContainer/Menu"]
+layout_direction = 3
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -33.0
+offset_top = -16.0
+offset_right = 33.0
+offset_bottom = 7.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("8_mne0k")
+theme_override_font_sizes/font_size = 40
+text = "شروع بازی"
+horizontal_alignment = 1
+
+[node name="CenterContainer2" type="CenterContainer" parent="."]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -99.0
+offset_top = -52.0
+offset_right = 93.0
+offset_bottom = 44.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+
+[node name="VBoxContainer" type="FlowContainer" parent="CenterContainer2"]
+layout_mode = 2
+theme_override_constants/v_separation = 210
+alignment = 1
+
+[node name="settings" type="TextureButton" parent="CenterContainer2/VBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture_normal = ExtResource("8_rhlev")
+texture_pressed = ExtResource("8_83k7r")
+texture_hover = ExtResource("8_83k7r")
+stretch_mode = 0
+
+[node name="Label" type="Label" parent="CenterContainer2/VBoxContainer/settings"]
+layout_direction = 3
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -33.0
+offset_top = -16.0
+offset_right = 33.0
+offset_bottom = 7.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "تنظیمات"
+horizontal_alignment = 1
+
+[node name="CenterContainer3" type="CenterContainer" parent="."]
+anchors_preset = -1
+anchor_left = 0.5
+anchor_top = 0.753
+anchor_right = 0.5
+anchor_bottom = 0.753
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+
+[node name="VBoxContainer" type="FlowContainer" parent="CenterContainer3"]
+layout_mode = 2
+theme_override_constants/v_separation = 210
+alignment = 1
+
+[node name="exit" type="TextureButton" parent="CenterContainer3/VBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture_normal = ExtResource("8_rhlev")
+texture_pressed = ExtResource("8_83k7r")
+texture_hover = ExtResource("8_83k7r")
+stretch_mode = 0
+
+[node name="Label" type="Label" parent="CenterContainer3/VBoxContainer/exit"]
+layout_direction = 3
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -33.0
+offset_top = -16.0
+offset_right = 33.0
+offset_bottom = 7.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "خروج"
+horizontal_alignment = 1
+
+[connection signal="pressed" from="HBoxContainer/wheal_chance" to="." method="_on_wheal_chance_pressed"]
+[connection signal="pressed" from="CenterContainer/VBoxContainer/Menu" to="." method="_on_menu_pressed"]
+[connection signal="pressed" from="CenterContainer2/VBoxContainer/settings" to="." method="_on_settings_pressed"]
+[connection signal="pressed" from="CenterContainer3/VBoxContainer/exit" to="." method="_on_exit_pressed"]
